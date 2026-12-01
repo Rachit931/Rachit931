@@ -42,7 +42,7 @@ Trying to apply ideas into projects to make the path visible with implementation
 - 🔍 **AI Reliability** — agent evaluation, observability, failure analysis, and regression testing.
 - ⚙️ **AI Infrastructure** — Docker, OpenTelemetry, backend systems, and production AI applications.
 - 🐹 **Go Development** — CLI applications, concurrency, and backend engineering.
-- 🌐 **Open Source** — exploring large codebases, meaningful contributions, and GSoC preparation.
+- 🌐 **Open Source** — exploring large codebases, meaningful contributions. 
 
 ---
 
