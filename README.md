@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,45:203A43,100:00C9A7&height=230&section=header&text=Rachit&fontSize=76&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%20%2F%20ML%20Engineer%20%7C%20Open%20Source%20Enthusiast&descAlignY=58&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=00C9A7&center=true&vCenter=true&width=850&lines=Building+Intelligent+Systems%2C+Not+Just+Models;AI+Agents+%7C+LLMs+%7C+Multimodal+ML;Go+%7C+Python+%7C+AI+Infrastructure;Exploring+Open+Source+%26+Preparing+for+GSoC;Engineering+Reliable+AI+Systems." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=00C9A7&center=true&vCenter=true&width=850&lines=Building+Intelligent+Systems%2C+Not+Just+Models;AI+Agents+%7C+LLMs+%7C+Multimodal+ML;Go+%7C+Python+%7C+AI+Infrastructure;Exploring+Open+Source+%26;Engineering+Reliable+AI+Systems." alt="Typing SVG" />
 
 <br/>
 
